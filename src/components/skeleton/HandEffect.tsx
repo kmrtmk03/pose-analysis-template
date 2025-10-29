@@ -20,7 +20,7 @@ export const HandEffect = ({ x, y, color, isHandUp }: HandEffectProps) => {
     left: `${(x + 1) / 2 * 100}%`,
     // y: -1 -> top: 100%, y: 1 -> top: 0%
     top: `${(-y + 1) / 2 * 100}%`,
-    '--effect-color': color,
+    '--effect-color': isHandUp ? color : '#333',
   };
 
   return <div className={effectClassName} style={style} />;
